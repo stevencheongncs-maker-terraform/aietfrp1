@@ -1,0 +1,12 @@
+{
+  "name": "ScriptGenius Pro & Market Intelligence",
+  "description": "Professional AI Script Generator and Market Intelligence Terminal. Optimized for local XAMPP and Cloud (Vercel/Netlify) deployment.",
+  "requestFramePermissions": [],
+  "deployment": {
+    "platform": "Vercel",
+    "automatic": true,
+    "env_required": [
+      "API_KEY"
+    ]
+  }
+}

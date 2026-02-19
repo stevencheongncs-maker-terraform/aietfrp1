@@ -1,11 +1,31 @@
-<div align="center">
+# ScriptGenius Pro Deployment
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+Professional AI Video Script Generator optimized for **Apache Tomcat** (XAMPP).
 
-  <h1>Built with AI Studio</h2>
+## Automatic Deployment (Windows)
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+1.  Open the project folder in File Explorer.
+2.  Double-click **`deploy.bat`**.
+3.  The script will automatically:
+    -   Run `mvn package` to build the WAR.
+    -   Copy `scriptgenius.war` to `C:\xampp\tomcat\webapps\`.
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+## Manual Deployment
 
-</div>
+If you prefer manual steps:
+
+```bash
+# 1. Build
+mvn clean package
+
+# 2. Deploy
+cp target/scriptgenius.war C:/xampp/tomcat/webapps/
+```
+
+## Accessing the App
+
+1.  Start **Tomcat** in the **XAMPP Control Panel**.
+2.  Navigate to [http://localhost:8080/scriptgenius/](http://localhost:8080/scriptgenius/)
+
+---
+**Note:** Ensure Maven is installed and available in your system's `PATH`.

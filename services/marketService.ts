@@ -1,0 +1,1 @@
+// This file is no longer used by ScriptGenius Pro and has been removed to maintain a clean project structure.
